@@ -1,4 +1,4 @@
-# Ralph's Computer Engineering Portfolio
+# Ralph's Portfolio
 
 A personal academic portfolio website showcasing Ralph's background, technical interests, tools, and selected group projects.
 

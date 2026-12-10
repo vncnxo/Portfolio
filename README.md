@@ -12,6 +12,8 @@ A personal academic portfolio website showcasing Ralph's background, technical i
 
 1. Download or clone this repository.
 2. Open `index.html` in a web browser.
+OR 
+3. View it live at [View My Live Portfolio](https://vncnxo.github.io/Portfolio/)
 
 No build tools or package installation are required.
 
